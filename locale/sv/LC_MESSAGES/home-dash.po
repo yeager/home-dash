@@ -1,0 +1,56 @@
+# Swedish translation for home-dash
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+
+msgid "positional arguments"
+msgstr "positionsargument"
+
+msgid "options"
+msgstr "flaggor"
+
+msgid "home-dash - Home dashboard for macOS"
+msgstr "home-dash - Hem-dashboard för macOS"
+
+msgid "Output format (default: text)"
+msgstr "Utdataformat (standard: text)"
+
+msgid "Save to file"
+msgstr "Spara till fil"
+
+msgid "Weather location (default: Stockholm)"
+msgstr "Väderplats (standard: Stockholm)"
+
+msgid "Transit stop ID"
+msgstr "Hållplats-ID"
+
+msgid "Show this help message and exit"
+msgstr "Visa detta hjälpmeddelande och avsluta"
+
+msgid "Show version number and exit"
+msgstr "Visa versionsnummer och avsluta"
+
+msgid ""
+"\n"
+"Examples:\n"
+"  home-dash                           # Show dashboard in terminal\n"
+"  home-dash -f html -o dash.html      # Generate HTML widget\n"
+"  home-dash --location \"Göteborg\"     # Different city\n"
+"        "
+msgstr ""
+"\n"
+"Exempel:\n"
+"  home-dash                           # Visa dashboard i terminalen\n"
+"  home-dash -f html -o dash.html      # Generera HTML-widget\n"
+"  home-dash --location \"Göteborg\"     # Annan stad\n"
+"        "
+
+msgid "Weather unavailable"
+msgstr "Väder ej tillgängligt"
+
+msgid "Departures"
+msgstr "Avgångar"
+
+msgid "📄 Saved to: {file}"
+msgstr "📄 Sparad till: {file}"
